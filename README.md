@@ -57,7 +57,7 @@ cd frontend
 npm install
 npm run dev
 ```
-*(Running at localhost:5174)*
+*(Running at localhost:5173)*
 
 ---
 
