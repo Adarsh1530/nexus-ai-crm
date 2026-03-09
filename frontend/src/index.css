@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f172a;
+  --color-card: #1e293b;
+  --color-primary: #6366f1;
+  --color-accent: #22c55e;
+}
+
+@utility glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-xl transition-all duration-300;
+}
+
+@utility glass-button {
+  @apply flex items-center justify-center gap-2 px-6 py-3 bg-primary/20 hover:bg-primary/40 border border-primary/30 rounded-xl font-semibold transition-all duration-300 active:scale-95;
+}
+
+@utility accent-button {
+  @apply flex items-center justify-center gap-2 px-6 py-3 bg-accent/20 hover:bg-accent/40 border border-accent/30 rounded-xl font-semibold transition-all duration-300 active:scale-95;
+}
+
+@utility input-field {
+  @apply w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-primary/50 transition-all;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+}
+
+/* Custom animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
